@@ -202,7 +202,7 @@ function renderKpis(){
     <div class="kpi"><span>أعضاء</span><b>${state.members.length}</b></div>
     <div class="kpi"><span>القسط الشهري</span><b>${money(state.installment)}</b></div>
     <div class="kpi"><span>قيمة الدور</span><b>${money(pot())}</b></div>
-    <div class="kpi"><span>دفعوا الشهر ده</span><b style="color:var(--accent)">${paidCount} / ${state.members.length}</b></div>`;
+    <div class="kpi"><span>دفعوا الشهر ده</span><b style="color:var(--accent)">${paidCount} من ${state.members.length}</b></div>`;
 }
 function renderMembers(){
   const m=cur();
