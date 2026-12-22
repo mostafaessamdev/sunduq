@@ -175,7 +175,7 @@ function seed(){
   const months=[];
   let y=2026,m=6; // يوليو
   members.forEach((mem,i)=>{
-    months.push({no:i+1,y,m,memberId:mem.id,paid:[],done:false});
+    months.push({no:i+1,y,m,memberId:mem.id,paid:i===3?members.slice(0,5).map(x=>x.id):[],done:false});
     m++; if(m>11){m=0;y++;}
   });
   // fix: simple seeded paid lists
